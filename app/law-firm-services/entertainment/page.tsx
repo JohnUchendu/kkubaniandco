@@ -4,15 +4,13 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: "/",
+    canonical: "https://www.kkubaniandco.com/law-firm-services/entertainment/",
     languages: {
       "en-US": "/en-US",
       "en-GB": "/en-GB",
     },
   },
-  // openGraph: {
-  //   images: '/og-image.png',
-  // },
+ 
   title: "Entertainment law service ",
   description:
     "Expert Entertainment legal services in Lagos, Port Harcourt, Abuja, Nigeria. Navigate regulations, mergers, acquisitions, and compliance with K.K. Ubani & Co.",

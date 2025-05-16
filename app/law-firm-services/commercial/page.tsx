@@ -3,15 +3,13 @@ import React from "react";
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: "/",
+    canonical: "https://www.kkubaniandco.com/law-firm-services/commercial/",
     languages: {
       "en-US": "/en-US",
       "en-GB": "/en-GB",
     },
   },
-  // openGraph: {
-  //   images: '/og-image.png',
-  // },
+ 
 
   title: "Commercial law service",
   description:

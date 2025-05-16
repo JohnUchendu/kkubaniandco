@@ -3,15 +3,13 @@ import React from "react";
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: "/",
+    canonical: "https://www.kkubaniandco.com/law-firm-services/real-estate/",
     languages: {
       "en-US": "/en-US",
       "en-GB": "/en-GB",
     },
   },
-  // openGraph: {
-  //   images: '/og-image.png',
-  // },
+  
   title: "Real estate law service | K.K. Ubani & Co. ",
   description:
     "Expert real estate legal services in Lagos, Port Harcourt and Abuja, Nigeria. Navigate regulations, mergers, acquisitions, and compliance with K.K. Ubani & Co.",

@@ -3,15 +3,13 @@ import React from "react";
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: "/",
+    canonical: "https://www.kkubaniandco.com/law-firm-services/alternative-dispute-resolution/",
     languages: {
       "en-US": "/en-US",
       "en-GB": "/en-GB",
     },
   },
-  // openGraph: {
-  //   images: '/og-image.png',
-  // },
+ 
   title: "Alternative Dispute Resolution (ADR) law service",
   description:
     "Expert alternative dispute resolution (adr) legal services Lagos, Port Harcourt, Abuja, Nigeria. Navigate regulations, mergers, acquisitions, and compliance with K.K. Ubani & Co.",

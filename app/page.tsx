@@ -5,23 +5,22 @@ import Hero from "@/components/Hero";
 import OurServices from "@/components/Services";
 
 import Welcome from "@/components/Welcome";
-import Solution from "@/components/Solution";
+
 
 import React from "react";
 import Testimonials from "../components/Testimonial";
 import BookingButton from "../components/BookingButton";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.kkubaniandco.com"),
   alternates: {
-    canonical: "https://kkubaniandco.com",
-    // languages: {
-    //   'en-US': '/en-US',
-    //   'en-GB': '/en-GB',
-    // },
+    canonical: "https://www.kkubaniandco.com",
+    languages: {
+      "en-US": "/en-US",
+      "en-GB": "/en-GB",
+    },
   },
-  openGraph: {
-    images: "/og-image.png",
-  },
+  
   title: "K.K. Ubani & Co.",
   description: "Number 1 law firm with K.K. Ubani & Co.",
   generator: "",

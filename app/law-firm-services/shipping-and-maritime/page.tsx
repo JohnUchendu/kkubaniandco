@@ -3,15 +3,13 @@ import React from "react";
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: "/",
+    canonical: "https://www.kkubaniandco.com/law-firm-services/shipping-and-maritime/",
     languages: {
       "en-US": "/en-US",
       "en-GB": "/en-GB",
     },
   },
-  // openGraph: {
-  //   images: '/og-image.png',
-  // },
+
   title: "Shipping and maritime law service ",
   description:
     "Expert shipping and maritime legal services Lagos, Port Harcourt and Abuja in Nigeria. Navigate regulations, mergers, acquisitions, and compliance with K.K. Ubani & Co.",
@@ -27,9 +25,9 @@ export const metadata: Metadata = {
     "lawyer needed for Shipping and maritime law case",
     "Shipping and maritime court case lawyer",
   ],
-  authors: [{ name: "John" }],
-  creator: "John Uchendu",
-  publisher: "John Uchendu",
+  authors: [{ name: "eca" }],
+  creator: "eca",
+  publisher: "eca",
   formatDetection: {
     email: false,
     address: false,

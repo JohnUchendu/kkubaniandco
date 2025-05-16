@@ -3,33 +3,31 @@ import React from "react";
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: "/",
+    canonical:
+      "https://www.kkubaniandco.com/law-firm-services/energy-and-natural-resources/",
     languages: {
       "en-US": "/en-US",
       "en-GB": "/en-GB",
     },
   },
-  // openGraph: {
-  //   images: '/og-image.png',
-  // },
-  title: "Commercial law service",
+
+  title: "Energy and Natural Resources",
   description:
-    "Expert corporate legal services in Lagos, Port Harcourt, Abuja, Nigeria. Navigate regulations, mergers, acquisitions, and compliance with K.K. Ubani & Co.",
+    "Expert energy and natural resources legal services in Lagos, Port Harcourt, Abuja, Nigeria. Navigate regulations, mergers, acquisitions, and compliance with K.K. Ubani & Co.",
   generator: "",
   applicationName: "K.K.Ubani&Co.",
   referrer: "origin-when-cross-origin",
   keywords: [
     "Law firm services",
-    "Commercial",
-    "Entertainment legal service ",
-    "Commercial law service ",
-    "Commercial law",
-    "lawyer needed for Commercial law case",
-    "Commercial legal court case lawyer",
+
+    "energy and natural resources law service ",
+    "energy and natural resources law",
+    "lawyer needed for energy and natural resources law case",
+    "energy and natural resources legal court case lawyer",
   ],
-  authors: [{ name: "John" }],
-  creator: "John Uchendu",
-  publisher: "John Uchendu",
+  authors: [{ name: "eca" }],
+  creator: "eca",
+  publisher: "eca",
   formatDetection: {
     email: false,
     address: false,
