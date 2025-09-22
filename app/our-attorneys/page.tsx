@@ -59,14 +59,14 @@ const attorneys = [
     intro:
       "Kenneth K. Ubani is a seasoned corporate lawyer with 15+ years of experience in litigation, business law, and regulatory compliance.",
   },
-  {
-    name: "Deborah N. Ikechukwu",
-    office: "Practice Manager/ Senior Associate",
-    image: "/our-attorneys/deborah.PNG",
-    bioUrl: "/our-attorneys/deborah-ikechukwu",
-    intro:
-      "One of Deborah’s greatest strength is her ability to manage client relationship with ease.",
-  },
+  // {
+  //   name: "Deborah N. Ikechukwu",
+  //   office: "Practice Manager/ Senior Associate",
+  //   image: "/our-attorneys/deborah.PNG",
+  //   bioUrl: "/our-attorneys/deborah-ikechukwu",
+  //   intro:
+  //     "One of Deborah’s greatest strength is her ability to manage client relationship with ease.",
+  // },
 
   {
     name: "Victor Ubochi",

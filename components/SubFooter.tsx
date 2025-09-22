@@ -8,15 +8,9 @@ const SubFooter = () => {
         Copyright © 2025 K.K. Ubani & Co. All Rights Reserved.
       </div>
 
-      <div className="mt-12 flex justify-center">
-        <Link href="https://eaglecontractoragency.vercel.app/">
-          <Image
-            src="/eagle.png"
-            alt="Eagle Contractor Logo"
-            width={35}
-            height={35}
-            className="object-contain hover:opacity-80 transition duration-300"
-          />ECA
+      <div className="mt-5 text-center text-xs text-gray-500 flex justify-center">
+        <Link href="https://ibiz.name.ng/">
+          iBiz Businees Suite
         </Link>
       </div>
     </>
