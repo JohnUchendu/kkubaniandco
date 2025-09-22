@@ -10,7 +10,7 @@ const SubFooter = () => {
 
       <div className="mt-5 text-center text-xs text-gray-500 flex justify-center">
         <Link href="https://ibiz.name.ng/">
-          iBiz Businees Suite
+          iBiz Business Suite
         </Link>
       </div>
     </>
