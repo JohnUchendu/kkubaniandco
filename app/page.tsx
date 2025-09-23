@@ -27,9 +27,9 @@ export const metadata: Metadata = {
   applicationName: "K.K.Ubani&Co.",
   referrer: "origin-when-cross-origin",
   keywords: ["K.K. Ubani & Co.", "Gratias Deo Chambers"],
-  authors: [{ name: "John" }],
-  creator: "John Uchendu",
-  publisher: "John Uchendu",
+  authors: [{ name: "K.K. UBANI & CO" }],
+  creator: "K.K. UBANI & CO",
+  publisher: "K.K. UBANI & CO",
   formatDetection: {
     email: false,
     address: false,
